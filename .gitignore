@@ -1,0 +1,18 @@
+# Maven / Java
+backend/target/
+*.jar
+*.class
+.mvn/
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
